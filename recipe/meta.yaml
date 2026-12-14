@@ -3,7 +3,7 @@
 
 package:
   name: r-systemfonts
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a2696226793c8bd8eba401afc93c29f997e6e6e93ebc069c60e6a9e351e1d9fb
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
